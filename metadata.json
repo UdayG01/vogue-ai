@@ -1,0 +1,5 @@
+{
+  "name": "Vogue.ai",
+  "description": "Your personal AI stylist. Upload a clothing item, and our advanced Gemini reasoning engine will curate perfect outfits for any occasion, visualized in stunning detail.",
+  "requestFramePermissions": []
+}
